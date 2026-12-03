@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/yashtiwari4677/dsa-questions/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/yashtiwari4677/dsa-questions/tree/master/0152-maximum-product-subarray) |
 | [0268-missing-number](https://github.com/yashtiwari4677/dsa-questions/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
@@ -34,4 +35,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/yashtiwari4677/dsa-questions/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/yashtiwari4677/dsa-questions/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
