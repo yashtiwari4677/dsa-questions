@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/yashtiwari4677/dsa-questions/tree/master/0002-add-two-numbers) |
 | [0268-missing-number](https://github.com/yashtiwari4677/dsa-questions/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
@@ -36,4 +37,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/yashtiwari4677/dsa-questions/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/yashtiwari4677/dsa-questions/tree/master/0152-maximum-product-subarray) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/yashtiwari4677/dsa-questions/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/yashtiwari4677/dsa-questions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
