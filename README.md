@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/yashtiwari4677/dsa-questions/tree/master/0152-maximum-product-subarray) |
 | [0238-product-of-array-except-self](https://github.com/yashtiwari4677/dsa-questions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/yashtiwari4677/dsa-questions/tree/master/0268-missing-number) |
+| [0485-max-consecutive-ones](https://github.com/yashtiwari4677/dsa-questions/tree/master/0485-max-consecutive-ones) |
 | [0918-maximum-sum-circular-subarray](https://github.com/yashtiwari4677/dsa-questions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Hash Table
 |  |
